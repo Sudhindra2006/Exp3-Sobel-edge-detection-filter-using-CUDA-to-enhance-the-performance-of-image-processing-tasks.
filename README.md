@@ -2,7 +2,7 @@
 <h3>NAME: SUDHINDRA R</h3>
 <h3>REGISTER NO: 212224240164 </h3>
 <h3>EX. NO: 3</h3>
-<h3>DATE: 12/06/2026</h3>
+<h3>DATE: 06/12/2026</h3>
 <h1> <align=center> Sobel edge detection filter using CUDA </h3>
   Implement Sobel edge detection filtern using GPU.</h3>
 Experiment Details:
